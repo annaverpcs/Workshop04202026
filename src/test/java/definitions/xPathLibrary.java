@@ -6,4 +6,7 @@ public class xPathLibrary {
     public static String sGoogleURL = "https://www.google.com/";
     public static String sTargetURL = "https://www.target.com/";
     public  static String sLoginButton = "//button[contains(text(),'Login')]";
+    public static String sSignInButton;
+    public static String sEmailTextField;
+    public static String sPasswordTextField;
 }
